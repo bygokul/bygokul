@@ -1,6 +1,6 @@
 # Hi, I’m Gokul
 
-I build Python tools for inference and developer workflows. I’m interested in the details that get lost in a summary, like which requests got slower or which tests exercise a changed function.
+I’m a software engineer interested in how ML platforms work at scale. I like figuring out why systems slow down, how they recover from failures, and what makes them easier for developers to use.
 
 ## [Tailpair](https://github.com/GokulRaj2210/tailpair) · Inference latency
 
