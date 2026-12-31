@@ -1,37 +1,31 @@
-### Hi there, I'm Gokul 👋
+# Hi, I’m Gokul
 
-## I'm a MSCS Grad, Data Scientist, Competitive Programmer !
+I build Python tools for inference and developer workflows. I’m interested in the details that get lost in a summary, like which requests got slower or which tests exercise a changed function.
 
-- 🔭 I’m currently figuring out why Data Science is so Cool 😍
-- 🌱 I’m currently learning everything 🤣
-- 👯 I’m looking to collaborate with ML enthusiast
-- 🥅 2021 Goals: Contribute more to Open Source projects
--  ⚡ Fun fact: I love to cook, and try new recepices.
+## [Tailpair](https://github.com/GokulRaj2210/tailpair) · Inference latency
 
-### 📫 How to reach me? 
+Two builds meet a 100 ms deadline on three of six requests each. Were they the same three?
 
-  ⦿ Visit my [Website](https://nostalgic-visvesvaraya-bd36d6.netlify.app/) 🌐 <br>
-  ⦿ Connect with me on [LinkedIn](https://www.linkedin.com/in/jgokulraj/) 👨🏻‍💻 <br>
-  ⦿ Shoot Me an [Email](mailto:gokulrajhere@gmail.com) 💌 <br>
-  
-### Languages and Tools:
+Run the synthetic example from the Tailpair directory with Python 3.10+.
 
-[<img align="left" alt="Python" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" />](https://www.python.org/)
-[<img align="left" alt="TensorFlow" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/tensorflow/tensorflow.png" />](https://www.tensorflow.org/)
-[<img align="left" alt="SKlearn" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/scikit-learn/scikit-learn.png" />](https://scikit-learn.org/stable/)
-[<img align="left" alt="HTML5" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[<img align="left" alt="CSS3" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" />](https://www.w3.org/Style/CSS/Overview.en.html)
-[<img align="left" alt="JavaScript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[<img align="left" alt="React" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" />](https://reactjs.org/)
-[<img align="left" alt="Node.js" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" />](https://nodejs.org/en/)
-[<img align="left" alt="SQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png" />](https://www.sql.org/)
-[<img align="left" alt="MySQL" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png" />](https://www.mysql.com/)
-[<img align="left" alt="MongoDB" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mongodb/mongodb.png" />](https://www.mongodb.com/)
-[<img align="left" alt="Git" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" />](https://git-scm.com/)
-[<img align="left" alt="GitHub" width="26px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />](https://github.com/GokulRaj2210)
-[<img align="left" alt="Terminal" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" />](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview)
+```sh
+python3 tailpair.py demo/baseline.csv demo/candidate.csv --deadline-ms 100
+```
 
-<br />
-<br />
+Matching by request ID reveals two new misses and two recoveries. One request slips from 100 to 101 ms. Another fails in just 4 ms. The demo exits with code 1 to flag the new misses.
 
----
+## [Cartograph](https://github.com/GokulRaj2210/cartograph-mcp) · Code navigation
+
+Before changing a function, I want to know who calls it and which tests to run first. Cartograph follows callers and imports in a local SQLite graph. Its CLI and MCP server suggest tests, but dynamic calls can escape static analysis.
+
+[Explore Cartograph’s own code graph](https://gokulraj2210.github.io/cartograph-mcp/)
+
+## More projects
+
+| Project | What it helps you do |
+| --- | --- |
+| [MCP Callcheck](https://github.com/GokulRaj2210/mcp-callcheck) | Replay saved inputs against changed tool schemas without calling a server. |
+| [Stencil Decode](https://github.com/GokulRaj2210/stencil-decode) | See why a token was blocked during constrained decoding. |
+| [Rerun Receipt](https://github.com/GokulRaj2210/rerun-receipt) | Separate time spent repeating successful CI jobs from time spent recovering failures. |
+| [Batch Window](https://github.com/GokulRaj2210/batch-window) | Simulate when padding makes a larger inference batch slower. |
+| [Agent Flight Recorder](https://github.com/GokulRaj2210/agent-flight-recorder) | Replay recorded model calls in regression tests. |
